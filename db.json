@@ -1,0 +1,130 @@
+{
+  "tasks": [
+    {
+      "id": "2",
+      "title": "API Authentication Layer",
+      "description": "Implement JWT-based auth with refresh token rotation and silent re-authentication strategy.",
+      "column": "done",
+      "priority": "high",
+      "tags": [
+        "backend",
+        "security"
+      ],
+      "createdAt": "2024-01-02T10:00:00.000Z",
+      "updatedAt": "2024-01-04T10:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Kanban Board MVP",
+      "description": "Build the core kanban board with drag-and-drop, column management, and task CRUD operations.",
+      "column": "done",
+      "priority": "high",
+      "tags": [
+        "frontend",
+        "core"
+      ],
+      "createdAt": "2024-01-03T10:00:00.000Z",
+      "updatedAt": "2026-03-28T19:23:28.624Z"
+    },
+    {
+      "id": "5",
+      "title": "User Onboarding Flow",
+      "description": "Design and implement step-by-step onboarding with tooltips, empty states, and first-run experience.",
+      "column": "review",
+      "priority": "medium",
+      "tags": [
+        "ux",
+        "frontend"
+      ],
+      "createdAt": "2024-01-05T10:00:00.000Z",
+      "updatedAt": "2026-03-29T08:52:49.879Z"
+    },
+    {
+      "id": "6",
+      "title": "Real-time Collaborationyff",
+      "description": "Add WebSocket support for live task updates, presence indicators, and conflict resolution.",
+      "column": "in_progress",
+      "priority": "high",
+      "tags": [
+        "backend",
+        "websockets"
+      ],
+      "createdAt": "2024-01-06T10:00:00.000Z",
+      "updatedAt": "2026-03-28T19:21:42.069Z"
+    },
+    {
+      "id": "7",
+      "title": "Performance Monitoring",
+      "description": "Integrate error tracking, performance metrics, and user analytics dashboard.",
+      "column": "in_progress",
+      "priority": "low",
+      "tags": [
+        "devops",
+        "monitoring"
+      ],
+      "createdAt": "2024-01-06T10:00:00.000Z",
+      "updatedAt": "2024-01-08T10:00:00.000Z"
+    },
+    {
+      "id": "8",
+      "title": "Mobile Responsive Layout",
+      "description": "Adapt the kanban board for mobile with swipe gestures, bottom sheets, and touch-optimized interactions.",
+      "column": "backlog",
+      "priority": "medium",
+      "tags": [
+        "mobile",
+        "responsive"
+      ],
+      "createdAt": "2024-01-07T10:00:00.000Z",
+      "updatedAt": "2024-01-08T10:00:00.000Z"
+    },
+    {
+      "id": "9",
+      "title": "Keyboard Navigation",
+      "description": "Full keyboard accessibility: move tasks between columns, open modals, and navigate the board without a mouse.",
+      "column": "backlog",
+      "priority": "low",
+      "tags": [
+        "a11y"
+      ],
+      "createdAt": "2024-01-08T10:00:00.000Z",
+      "updatedAt": "2024-01-08T10:00:00.000Z"
+    },
+    {
+      "id": "10",
+      "title": "Dark Mode Support",
+      "description": "Implement system-aware dark mode with manual toggle and persistent preference storage.",
+      "column": "in_progress",
+      "priority": "low",
+      "tags": [
+        "ui",
+        "theming"
+      ],
+      "createdAt": "2024-01-08T10:00:00.000Z",
+      "updatedAt": "2026-03-28T15:17:03.505Z"
+    },
+    {
+      "title": "asdfasdf",
+      "description": "asdfasdfasdf",
+      "column": "review",
+      "priority": "medium",
+      "tags": [
+        "eeeee"
+      ],
+      "createdAt": "2026-03-28T15:12:30.398Z",
+      "updatedAt": "2026-03-28T15:12:30.398Z",
+      "id": "u_SKbT4FKWg"
+    },
+    {
+      "title": "ffff",
+      "description": "ddddddddd",
+      "column": "in_progress",
+      "priority": "low",
+      "tags": [],
+      "createdAt": "2026-03-28T15:22:23.796Z",
+      "updatedAt": "2026-03-28T15:22:23.796Z",
+      "id": "PLIdC599IkU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
