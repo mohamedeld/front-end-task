@@ -1,6 +1,5 @@
 "use client";
 
-import { useCallback, useRef } from "react";
 import { Droppable } from "@hello-pangea/dnd";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
@@ -10,6 +9,8 @@ import { useTaskStore } from "@/store/useTaskStore";
 import { ColumnHeader } from "../molecules";
 import { ColumnContent } from "./ColumnContent";
 import { useTask } from "@/hooks/useTask";
+import AddIcon from "@mui/icons-material/Add";
+import { AddTaskBtn } from "../atoms";
 
 interface TaskColumnProps {
   column: Column;
@@ -30,6 +31,9 @@ export function TaskColumn({ column, search, onTaskMount }: TaskColumnProps) {
     isFetchingNextPage,
     fetchNextPage,
   } = useTask(column.id as ColumnId, search);
+
+  const handleAdd = () => openCreateModal(column.id as ColumnId);
+
   return (
     <Box
       sx={{
@@ -48,8 +52,9 @@ export function TaskColumn({ column, search, onTaskMount }: TaskColumnProps) {
         column={column}
         total={total}
         isLoading={isLoading}
-        onAdd={() => openCreateModal(column.id as ColumnId)}
+        onAdd={handleAdd}
       />
+
       <Droppable droppableId={column.id}>
         {(provided, snapshot) => (
           <Box
@@ -71,7 +76,7 @@ export function TaskColumn({ column, search, onTaskMount }: TaskColumnProps) {
               refetch={refetch}
               search={search}
               column={column}
-              onAdd={() => openCreateModal(column.id as ColumnId)}
+              onAdd={handleAdd}
               onTaskMount={onTaskMount}
             />
             {provided.placeholder}
@@ -88,6 +93,8 @@ export function TaskColumn({ column, search, onTaskMount }: TaskColumnProps) {
           </Box>
         )}
       </Droppable>
+
+      <AddTaskBtn columnId={column.id as ColumnId} />
     </Box>
   );
 }
